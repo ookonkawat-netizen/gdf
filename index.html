@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VelvetLine Apparel — ร้านเครื่องแต่งกายและแฟชั่นครบวงจร</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div id="announcement-bar" class="announcement-bar">
+    <div class="container announcement-inner">
+      <span id="announcement-text">✨ คอลเลกชันใหม่! กรอกโค้ด <strong>STYLE10</strong> ลดทันที 10% | ส่งฟรีเมื่อช้อปครบ ฿1,500</span>
+      <button id="announcement-cta" class="announcement-cta" type="button">ดูโปรโมชั่น</button>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header id="main-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" id="brand-home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="10" fill="url(#brandGrad)" />
+            <path d="M10 11L18 26L26 11" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="18" cy="11" r="2" fill="#fde68a" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#18181b" />
+                <stop offset="1" stop-color="#9f1239" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="header-store-name">VelvetLine</strong>
+          <small id="header-store-sub">Apparel &amp; Fashion</small>
+        </span>
+      </a>
+
+      <!-- Live Search -->
+      <div class="search-wrapper">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          id="global-search"
+          placeholder="ค้นหาเสื้อเชิ้ต, เดรส, กางเกงยีนส์, แจ็กเก็ต, รองเท้า..."
+          autocomplete="off"
+        />
+        <div id="search-dropdown" class="search-dropdown hidden"></div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" title="สลับโหมดสีสว่าง/มืด" aria-label="สลับธีม">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button id="wishlist-nav-btn" class="icon-btn" type="button" title="รายการที่ชอบ" aria-label="รายการที่ชอบ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span id="wishlist-badge" class="badge-dot hidden">0</span>
+        </button>
+
+        <button id="cart-open-btn" class="cart-btn" type="button" aria-label="ตะกร้าสินค้า">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" stroke-linejoin="round" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-btn-label">ถุงช้อปปิ้ง</span>
+          <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+
+        <div id="auth-area" class="auth-area"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main SPA View Container -->
+  <main id="app-root"></main>
+
+  <!-- Footer -->
+  <footer id="main-footer" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect width="36" height="36" rx="10" fill="url(#brandGrad2)" />
+              <path d="M10 11L18 26L26 11" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="18" cy="11" r="2" fill="#fde68a" />
+              <defs>
+                <linearGradient id="brandGrad2" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#18181b" />
+                  <stop offset="1" stop-color="#9f1239" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong id="footer-store-name">VelvetLine</strong>
+            <small>Apparel &amp; Fashion</small>
+          </span>
+        </div>
+        <p class="footer-desc">
+          แบรนด์เสื้อผ้าและเครื่องแต่งกายสไตล์มินิมอลร่วมสมัย คัดสรรเนื้อผ้าคุณภาพ ใส่สบายได้ทุกโอกาส พร้อมส่งตรงถึงบ้านคุณทั่วประเทศ
+        </p>
+        <div class="payment-pills">
+          <span class="pay-pill">PromptPay QR</span>
+          <span class="pay-pill">โอนธนาคาร</span>
+          <span class="pay-pill">VISA / Master</span>
+          <span class="pay-pill">เก็บเงินปลายทาง</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>หมวดหมู่เครื่องแต่งกาย</h4>
+        <ul class="footer-links" id="footer-categories"></ul>
+      </div>
+
+      <div>
+        <h4>บริการสมาชิก</h4>
+        <ul class="footer-links">
+          <li><a href="#/" data-nav="catalog">เลือกชมคอลเลกชัน</a></li>
+          <li><a href="#/account" data-nav="account">บัญชีของฉัน &amp; คำสั่งซื้อ</a></li>
+          <li><a href="#/account" data-nav="wishlist">รายการที่ชอบ</a></li>
+          <li><a href="#/" data-nav="promos">โปรโมชั่น &amp; คูปอง</a></li>
+          <li><a href="#/admin" data-nav="admin">ระบบจัดการร้าน (Admin)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>บัญชีทดสอบระบบ (Demo)</h4>
+        <div class="demo-creds-box">
+          <p><strong>👤 สมาชิก:</strong> pim@email.com / <code>123456</code></p>
+          <p><strong>🛡️ แอดมิน:</strong> admin@velvetline.th / <code>admin1234</code></p>
+          <div class="demo-btn-row">
+            <button type="button" class="btn btn-xs btn-outline" id="quick-demo-member">ล็อกอินสมาชิก</button>
+            <button type="button" class="btn btn-xs btn-primary" id="quick-demo-admin">ล็อกอินแอดมิน</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 VelvetLine Apparel Thailand. ข้อมูลถูกจัดเก็บถาวรในเบราว์เซอร์ (LocalStorage).</span>
+        <span>ครบวงจรทั้งหน้าร้าน สมาชิก และระบบแอดมิน</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Out Drawer -->
+  <div id="cart-backdrop" class="backdrop hidden"></div>
+  <aside id="cart-drawer" class="drawer hidden" aria-label="ถุงช้อปปิ้ง">
+    <div class="drawer-header">
+      <div>
+        <h3>ถุงช้อปปิ้งของคุณ</h3>
+        <small id="cart-drawer-count">0 ชิ้น</small>
+      </div>
+      <button type="button" class="icon-close" id="cart-close-btn" aria-label="ปิดตะกร้า">✕</button>
+    </div>
+    <div id="cart-body" class="drawer-body"></div>
+    <div id="cart-footer" class="drawer-footer"></div>
+  </aside>
+
+  <!-- Generic Modal Container -->
+  <div id="modal-backdrop" class="backdrop hidden"></div>
+  <div id="modal-container" class="modal-container hidden" role="dialog" aria-modal="true">
+    <div id="modal-content" class="modal-card"></div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="js/product-art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
